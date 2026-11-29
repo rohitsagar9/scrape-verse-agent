@@ -1,0 +1,48 @@
+{
+  "collector_id": "c_mt5eqqbi2j9n8wv66n",
+  "url": "https://www.wemakedevs.org/hackathons",
+  "triggered_by": "hash_mismatch",
+  "old_hash": "f5dd0fa5e5b56506e66e42cc4a4cffde8b912bcf06fc1830b808ef96983f8784",
+  "new_hash": "f1dfb1585b6dd312f6b46d403f3d41da17bc2e80e5d861063680d5d66ed933b2",
+  "changed_fields": [
+    "title",
+    "score",
+    "author",
+    "url"
+  ],
+  "new_block_html": "<html lang=\"en\" op=\"news\"><head><meta name=\"referrer\" content=\"origin\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><link rel=\"icon\" href=\"y18.svg\"><link rel=\"stylesheet\" type=\"text/css\" href=\"news.css?QYdOM7bV8T2xE2v2qj9a\"><link rel=\"alternate\" type=\"application/rss+xml\" title=\"RSS\" href=\"rss\"><title>Hacker News</title></head><body><center><table id=\"hnmain\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"85%\" bgcolor=\"#f6f6ef\"><tr><td bgcolor=\"#ff6600\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"padding:2px\"><tr><td style=\"width:18px;padding-right:4px\"><a href=\"https://news.ycombinator.com\"><img src=\"y18.svg\" width=\"18\" height=\"18\" style=\"border:1px white solid; display:block\"></a></td><td style=\"line-height:12pt; height:10px;\"><span class=\"pagetop\"><b class=\"hnname\"><a href=\"news\">Hacker News</a></b><a href=\"newest\">new</a> | <a href=\"front\">past</a> | <a href=\"newcomments\">comments</a> | <a href=\"ask\">ask</a> | <a href=\"show\">show</a> | <a href=\"jobs\">jobs</a> | <a href=\"submit\" rel=\"nofollow\">submit</a></span></td><td style=\"text-align:right;padding-right:4px;\"><span class=\"pagetop\"><a href=\"login?goto=news\">login</a></span></td></tr></table></td></tr><tr style='height:10px'/><tr id=\"bigbox\"><td><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr class=\"athing submission\" id=\"50685643\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">1.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50685643' href='vote?id=50685643&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://arxiv.org/abs/2609.37693\">FP64 Is All You Want, INT8 Is All You Need, FP4&#x2F;6&#x2F;8 Is All You Have</a><span class=\"sitebit comhead\"> (<a href=\"from?site=arxiv.org\"><span class=\"sitestr\">arxiv.org</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50685643\">83 points</span> by <a href=\"user?id=peter_d_sherman\">peter_d_sherman</a> <span class=\"age\" title=\"2026-11-29T06:58:25\"><a href=\"item?id=50685643\">4 hours ago</a></span> <span id=\"unv_50685643\"></span> | <a href=\"item?id=50685643\">25&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50686093\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">2.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50686093' href='vote?id=50686093&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail\">&#x27;Enormous fear&#x27;: Scientist shares arrest by ICE despite pristine paper trail</a><span class=\"sitebit comhead\"> (<a href=\"from?site=science.org\"><span class=\"sitestr\">science.org</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50686093\">74 points</span> by <a href=\"user?id=Alien1Being\">Alien1Being</a> <span class=\"age\" title=\"2026-11-29T08:41:43\"><a href=\"item?id=50686093\">2 hours ago</a></span> <span id=\"unv_50686093\"></span> | <a href=\"item?id=50686093\">31&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50684400\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">3.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50684400' href='vote?id=50684400&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://www.attentionshoppers.net/\">Attention Kmart shoppers – music played over the store PA</a><span class=\"sitebit comhead\"> (<a href=\"from?site=attentionshoppers.net\"><span class=\"sitestr\">attentionshoppers.net</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50684400\">315 points</span> by <a href=\"user?id=ChrisArchitect\">ChrisArchitect</a> <span class=\"age\" title=\"2026-11-29T02:24:23\"><a href=\"item?id=50684400\">8 hours ago</a></span> <span id=\"unv_50684400\"></span> | <a href=\"item?id=50684400\">80&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50629853\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">4.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50629853' href='vote?id=50629853&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://www.hashbangcode.com/article/m-vave-fm-1-fm-synthesizer-and-success-open-source\">The M-Vave FM-1 FM Synthesizer and the Success of Open Source</a><span class=\"sitebit comhead\"> (<a href=\"from?site=hashbangcode.com\"><span class=\"sitestr\">hashbangcode.com</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50629853\">56 points</span> by <a href=\"user?id=speckx\">speckx</a> <span class=\"age\" title=\"2026-11-24T15:43:52\"><a href=\"item?id=50629853\">5 hours ago</a></span> <span id=\"unv_50629853\"></span> | <a href=\"item?id=50629853\">31&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50683972\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">5.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50683972' href='vote?id=50683972&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://adamgreenough.net/blog/wordpress-php-versions/\">Elephant in the Server Room: &gt;50% of WordPress Sites Run PHP That&#x27;s EOL by Jan</a><span class=\"sitebit comh",
+  "validation_failures": [],
+  "timestamp": "2026-11-29T11:07:08.308781+00:00",
+  "per_field_hashes": {
+    "title": {
+      "old": "783f44d86df5581604efd077eee16a810cfcde1bb078b7b02c6aae77252bba15",
+      "new": "4211ad1e5567b47ea65fcf4434ce5d0ed97db48cbf61351412c7ed56a70c9e6b",
+      "changed": true
+    },
+    "score": {
+      "old": "4113f50884ac8704dd1a79969c9ca105f7f9a088ca80a468fe772b5dc050f0a1",
+      "new": "4f2b4c236c24a78f1e5a1e245c8dd084a273117e05bf7a5464a655d275bc818e",
+      "changed": true
+    },
+    "author": {
+      "old": "8947868c47f530e407cf421ef457c275d889450b6fe79602c2d4efae0e5a8378",
+      "new": "c7cdf8e4498773079f79c5cf188a387d7412d4866696157bc5d85757698d4973",
+      "changed": true
+    },
+    "url": {
+      "old": "783f44d86df5581604efd077eee16a810cfcde1bb078b7b02c6aae77252bba15",
+      "new": "4211ad1e5567b47ea65fcf4434ce5d0ed97db48cbf61351412c7ed56a70c9e6b",
+      "changed": true
+    },
+    "comments_count": {
+      "old": "b89f9081b589974d3e9e1ae447723fbac000b074ad8bf18420ea1368bc62d301",
+      "new": "b89f9081b589974d3e9e1ae447723fbac000b074ad8bf18420ea1368bc62d301",
+      "changed": false
+    },
+    "rank": {
+      "old": "da1f1cc731e928b2d1a96d11edee8d11e2b45867beae4ccd6c8086061caa24e0",
+      "new": "da1f1cc731e928b2d1a96d11edee8d11e2b45867beae4ccd6c8086061caa24e0",
+      "changed": false
+    }
+  }
+}
