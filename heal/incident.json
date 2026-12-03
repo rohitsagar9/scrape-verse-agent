@@ -1,0 +1,48 @@
+{
+  "collector_id": "c_mt5eqqbi2j9n8wv66n",
+  "url": "https://www.wemakedevs.org/hackathons",
+  "triggered_by": "hash_mismatch",
+  "old_hash": "f5dd0fa5e5b56506e66e42cc4a4cffde8b912bcf06fc1830b808ef96983f8784",
+  "new_hash": "f588f55032c543c0d4da2906781e7f0e1ac090b16f87f0bf90d7053d61e2ceac",
+  "changed_fields": [
+    "score",
+    "url",
+    "title",
+    "author"
+  ],
+  "new_block_html": "<html lang=\"en\" op=\"news\"><head><meta name=\"referrer\" content=\"origin\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><link rel=\"icon\" href=\"y18.svg\"><link rel=\"stylesheet\" type=\"text/css\" href=\"news.css?QYdOM7bV8T2xE2v2qj9a\"><link rel=\"alternate\" type=\"application/rss+xml\" title=\"RSS\" href=\"rss\"><title>Hacker News</title></head><body><center><table id=\"hnmain\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"85%\" bgcolor=\"#f6f6ef\"><tr><td bgcolor=\"#ff6600\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"padding:2px\"><tr><td style=\"width:18px;padding-right:4px\"><a href=\"https://news.ycombinator.com\"><img src=\"y18.svg\" width=\"18\" height=\"18\" style=\"border:1px white solid; display:block\"></a></td><td style=\"line-height:12pt; height:10px;\"><span class=\"pagetop\"><b class=\"hnname\"><a href=\"news\">Hacker News</a></b><a href=\"newest\">new</a> | <a href=\"front\">past</a> | <a href=\"newcomments\">comments</a> | <a href=\"ask\">ask</a> | <a href=\"show\">show</a> | <a href=\"jobs\">jobs</a> | <a href=\"submit\" rel=\"nofollow\">submit</a></span></td><td style=\"text-align:right;padding-right:4px;\"><span class=\"pagetop\"><a href=\"login?goto=news\">login</a></span></td></tr></table></td></tr><tr style='height:10px'/><tr id=\"bigbox\"><td><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr class=\"athing submission\" id=\"50736464\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">1.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50736464' href='vote?id=50736464&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html\">Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth</a><span class=\"sitebit comhead\"> (<a href=\"from?site=zx2c4.com\"><span class=\"sitestr\">zx2c4.com</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50736464\">416 points</span> by <a href=\"user?id=cpach\">cpach</a> <span class=\"age\" title=\"2026-12-02T21:26:00\"><a href=\"item?id=50736464\">3 hours ago</a></span> <span id=\"unv_50736464\"></span> | <a href=\"item?id=50736464\">95&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50730738\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">2.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50730738' href='vote?id=50730738&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/\">NSA advises immediate transition to post-quantum cryptography</a><span class=\"sitebit comhead\"> (<a href=\"from?site=nsa.gov\"><span class=\"sitestr\">nsa.gov</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50730738\">1565 points</span> by <a href=\"user?id=intunderflow\">intunderflow</a> <span class=\"age\" title=\"2026-12-02T15:52:27\"><a href=\"item?id=50730738\">9 hours ago</a></span> <span id=\"unv_50730738\"></span> | <a href=\"item?id=50730738\">854&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50734452\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">3.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50734452' href='vote?id=50734452&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://words.filippo.io/nsa-advisory/\">What to Make of the NSA Advisory</a><span class=\"sitebit comhead\"> (<a href=\"from?site=filippo.io\"><span class=\"sitestr\">filippo.io</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50734452\">514 points</span> by <a href=\"user?id=jvdheyden\">jvdheyden</a> <span class=\"age\" title=\"2026-12-02T19:24:41\"><a href=\"item?id=50734452\">5 hours ago</a></span> <span id=\"unv_50734452\"></span> | <a href=\"item?id=50734452\">152&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50732864\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">4.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50732864' href='vote?id=50732864&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://marcarea.com/weblog/2026/11/04/ai-and-me\">The end of freelance web development</a><span class=\"sitebit comhead\"> (<a href=\"from?site=marcarea.com\"><span class=\"sitestr\">marcarea.com</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50732864\">329 points</span> by <a href=\"user?id=vishnugupta\">vishnugupta</a> <span class=\"age\" title=\"2026-12-02T18:00:41\"><a href=\"item?id=50732864\">7 hours ago</a></span> <span id=\"unv_50732864\"></span> | <a href=\"item?id=50732864\">293&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50719276\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">5.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50719276' href='vote?id=50719276&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://www.jalopnik.com/2329199/highway-michigan-left-turn-crashes-median-u-turn/\">The Michigan Left is a clever highway fix for cutting left-turn crashes</a><span class=\"sitebit comhead\"> (<a href=\"from?site=jalopnik.com\"><span clas",
+  "validation_failures": [],
+  "timestamp": "2026-12-03T01:10:18.850507+00:00",
+  "per_field_hashes": {
+    "comments_count": {
+      "old": "b89f9081b589974d3e9e1ae447723fbac000b074ad8bf18420ea1368bc62d301",
+      "new": "b89f9081b589974d3e9e1ae447723fbac000b074ad8bf18420ea1368bc62d301",
+      "changed": false
+    },
+    "score": {
+      "old": "4113f50884ac8704dd1a79969c9ca105f7f9a088ca80a468fe772b5dc050f0a1",
+      "new": "f9bfec290dde99ae0c57e4cd83cbc818cd6f361d82054f2628d6d5918dbfebc7",
+      "changed": true
+    },
+    "rank": {
+      "old": "da1f1cc731e928b2d1a96d11edee8d11e2b45867beae4ccd6c8086061caa24e0",
+      "new": "da1f1cc731e928b2d1a96d11edee8d11e2b45867beae4ccd6c8086061caa24e0",
+      "changed": false
+    },
+    "url": {
+      "old": "783f44d86df5581604efd077eee16a810cfcde1bb078b7b02c6aae77252bba15",
+      "new": "65aa63cd2affa3fdd9a0fcb62bdaadb3158be5eb1e5312209cc392f3504b3826",
+      "changed": true
+    },
+    "title": {
+      "old": "783f44d86df5581604efd077eee16a810cfcde1bb078b7b02c6aae77252bba15",
+      "new": "65aa63cd2affa3fdd9a0fcb62bdaadb3158be5eb1e5312209cc392f3504b3826",
+      "changed": true
+    },
+    "author": {
+      "old": "8947868c47f530e407cf421ef457c275d889450b6fe79602c2d4efae0e5a8378",
+      "new": "c7cdf8e4498773079f79c5cf188a387d7412d4866696157bc5d85757698d4973",
+      "changed": true
+    }
+  }
+}
