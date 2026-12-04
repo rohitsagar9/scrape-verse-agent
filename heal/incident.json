@@ -1,0 +1,48 @@
+{
+  "collector_id": "c_mt5eqqbi2j9n8wv66n",
+  "url": "https://www.wemakedevs.org/hackathons",
+  "triggered_by": "hash_mismatch",
+  "old_hash": "f5dd0fa5e5b56506e66e42cc4a4cffde8b912bcf06fc1830b808ef96983f8784",
+  "new_hash": "5c6de85b8cf63d2345e33d884a3678ba9a1edf913d9de6cfb0e96dab62d7c874",
+  "changed_fields": [
+    "title",
+    "score",
+    "url",
+    "author"
+  ],
+  "new_block_html": "<html lang=\"en\" op=\"news\"><head><meta name=\"referrer\" content=\"origin\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><link rel=\"icon\" href=\"y18.svg\"><link rel=\"stylesheet\" type=\"text/css\" href=\"news.css?kkKefiI067TOliWXlqTs\"><link rel=\"alternate\" type=\"application/rss+xml\" title=\"RSS\" href=\"rss\"><title>Hacker News</title></head><body><center><table id=\"hnmain\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"85%\" bgcolor=\"#f6f6ef\"><tr><td bgcolor=\"#ff6600\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"padding:2px\"><tr><td style=\"width:18px;padding-right:4px\"><a href=\"https://news.ycombinator.com\"><img src=\"y18.svg\" width=\"18\" height=\"18\" style=\"border:1px white solid; display:block\"></a></td><td style=\"line-height:12pt; height:10px;\"><span class=\"pagetop\"><b class=\"hnname\"><a href=\"news\">Hacker News</a></b><a href=\"newest\">new</a> | <a href=\"front\">past</a> | <a href=\"newcomments\">comments</a> | <a href=\"ask\">ask</a> | <a href=\"show\">show</a> | <a href=\"jobs\">jobs</a> | <a href=\"submit\" rel=\"nofollow\">submit</a></span></td><td style=\"text-align:right;padding-right:4px;\"><span class=\"pagetop\"><a href=\"login?goto=news\">login</a></span></td></tr></table></td></tr><tr style='height:10px'/><tr id=\"bigbox\"><td><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr class=\"athing submission\" id=\"50754860\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">1.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50754860' href='vote?id=50754860&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://drawsolve.com/blog/building-with-ai\">I quit big tech to build with AI</a><span class=\"sitebit comhead\"> (<a href=\"from?site=drawsolve.com\"><span class=\"sitestr\">drawsolve.com</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50754860\">191 points</span> by <a href=\"user?id=James_Stryker_D\">James_Stryker_D</a> <span class=\"age\" title=\"2026-12-04T00:55:48\"><a href=\"item?id=50754860\">2 hours ago</a></span> <span id=\"unv_50754860\"></span> | <a href=\"item?id=50754860\">125&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50755448\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">2.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50755448' href='vote?id=50755448&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://huggingface.co/Qwen/Qwen4-35B-A3B\">Qwen4-35B-A3B</a><span class=\"sitebit comhead\"> (<a href=\"from?site=huggingface.co\"><span class=\"sitestr\">huggingface.co</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50755448\">196 points</span> by <a href=\"user?id=Philpax\">Philpax</a> <span class=\"age\" title=\"2026-12-04T02:12:12\"><a href=\"item?id=50755448\">1 hour ago</a></span> <span id=\"unv_50755448\"></span> | <a href=\"item?id=50755448\">36&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50751970\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">3.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50751970' href='vote?id=50751970&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090\">Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090</a><span class=\"sitebit comhead\"> (<a href=\"from?site=axel-labs.com\"><span class=\"sitestr\">axel-labs.com</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50751970\">240 points</span> by <a href=\"user?id=bobbitybobob\">bobbitybobob</a> <span class=\"age\" title=\"2026-12-03T20:30:54\"><a href=\"item?id=50751970\">7 hours ago</a></span> <span id=\"unv_50751970\"></span> | <a href=\"item?id=50751970\">52&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50748168\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">4.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50748168' href='vote?id=50748168&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html\">How far behind are open-weight models?</a><span class=\"sitebit comhead\"> (<a href=\"from?site=sebastianraschka.com\"><span class=\"sitestr\">sebastianraschka.com</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50748168\">561 points</span> by <a href=\"user?id=ModelForge\">ModelForge</a> <span class=\"age\" title=\"2026-12-03T16:22:57\"><a href=\"item?id=50748168\">11 hours ago</a></span> <span id=\"unv_50748168\"></span> | <a href=\"item?id=50748168\">453&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50749139\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">5.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50749139' href='vote?id=50749139&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://www.superlogical.com/updates/rex-available-to-everyone\">Rex is now available to everyone</a><span class=\"sitebit comhead\"> (<a href=\"from?site=superlogical.com\"><span class=\"sitestr\">superlogical.com</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_507",
+  "validation_failures": [],
+  "timestamp": "2026-12-04T03:39:09.343108+00:00",
+  "per_field_hashes": {
+    "title": {
+      "old": "783f44d86df5581604efd077eee16a810cfcde1bb078b7b02c6aae77252bba15",
+      "new": "18dc8875ea4a629886b66845d807b26f6a9efa244dfc06d83b14cd4ea0fe6ec5",
+      "changed": true
+    },
+    "score": {
+      "old": "4113f50884ac8704dd1a79969c9ca105f7f9a088ca80a468fe772b5dc050f0a1",
+      "new": "d711f1091d8bbc195f56964e4f494d21a7ec7db1ebca137e63f5f130e7cac119",
+      "changed": true
+    },
+    "url": {
+      "old": "783f44d86df5581604efd077eee16a810cfcde1bb078b7b02c6aae77252bba15",
+      "new": "18dc8875ea4a629886b66845d807b26f6a9efa244dfc06d83b14cd4ea0fe6ec5",
+      "changed": true
+    },
+    "author": {
+      "old": "8947868c47f530e407cf421ef457c275d889450b6fe79602c2d4efae0e5a8378",
+      "new": "c7cdf8e4498773079f79c5cf188a387d7412d4866696157bc5d85757698d4973",
+      "changed": true
+    },
+    "comments_count": {
+      "old": "b89f9081b589974d3e9e1ae447723fbac000b074ad8bf18420ea1368bc62d301",
+      "new": "b89f9081b589974d3e9e1ae447723fbac000b074ad8bf18420ea1368bc62d301",
+      "changed": false
+    },
+    "rank": {
+      "old": "da1f1cc731e928b2d1a96d11edee8d11e2b45867beae4ccd6c8086061caa24e0",
+      "new": "da1f1cc731e928b2d1a96d11edee8d11e2b45867beae4ccd6c8086061caa24e0",
+      "changed": false
+    }
+  }
+}
