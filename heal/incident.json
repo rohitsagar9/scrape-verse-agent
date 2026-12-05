@@ -1,0 +1,48 @@
+{
+  "collector_id": "c_mt5eqqbi2j9n8wv66n",
+  "url": "https://www.wemakedevs.org/hackathons",
+  "triggered_by": "hash_mismatch",
+  "old_hash": "f5dd0fa5e5b56506e66e42cc4a4cffde8b912bcf06fc1830b808ef96983f8784",
+  "new_hash": "2173e99a6bec6323d0570bd93a2c73eff0204bfc5fa86edaf31c5f409a091f4e",
+  "changed_fields": [
+    "title",
+    "author",
+    "url",
+    "score"
+  ],
+  "new_block_html": "<html lang=\"en\" op=\"news\"><head><meta name=\"referrer\" content=\"origin\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><link rel=\"icon\" href=\"y18.svg\"><link rel=\"stylesheet\" type=\"text/css\" href=\"news.css?nWNYcQ7X3845HJabfmRR\"><link rel=\"alternate\" type=\"application/rss+xml\" title=\"RSS\" href=\"rss\"><title>Hacker News</title></head><body><center><table id=\"hnmain\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"85%\" bgcolor=\"#f6f6ef\"><tr><td bgcolor=\"#ff6600\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"padding:2px\"><tr><td style=\"width:18px;padding-right:4px\"><a href=\"https://news.ycombinator.com\"><img src=\"y18.svg\" width=\"18\" height=\"18\" style=\"border:1px white solid; display:block\"></a></td><td style=\"line-height:12pt; height:10px;\"><span class=\"pagetop\"><b class=\"hnname\"><a href=\"news\">Hacker News</a></b><a href=\"newest\">new</a> | <a href=\"front\">past</a> | <a href=\"newcomments\">comments</a> | <a href=\"ask\">ask</a> | <a href=\"show\">show</a> | <a href=\"jobs\">jobs</a> | <a href=\"submit\" rel=\"nofollow\">submit</a></span></td><td style=\"text-align:right;padding-right:4px;\"><span class=\"pagetop\"><a href=\"login?goto=news\">login</a></span></td></tr></table></td></tr><tr style='height:10px'/><tr id=\"bigbox\"><td><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr class=\"athing submission\" id=\"50770970\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">1.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50770970' href='vote?id=50770970&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems\">Google Play Integrity locks out alternative operating systems</a><span class=\"sitebit comhead\"> (<a href=\"from?site=consumerrights.wiki\"><span class=\"sitestr\">consumerrights.wiki</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50770970\">266 points</span> by <a href=\"user?id=DeepLogin\">DeepLogin</a> <span class=\"age\" title=\"2026-12-05T06:44:19\"><a href=\"item?id=50770970\">4 hours ago</a></span> <span id=\"unv_50770970\"></span> | <a href=\"item?id=50770970\">86&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50772169\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">2.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50772169' href='vote?id=50772169&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://tornikeo.com/your-attention-costs-100k/\">Attention Costs $100k</a><span class=\"sitebit comhead\"> (<a href=\"from?site=tornikeo.com\"><span class=\"sitestr\">tornikeo.com</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50772169\">25 points</span> by <a href=\"user?id=tornikeo\">tornikeo</a> <span class=\"age\" title=\"2026-12-05T10:41:53\"><a href=\"item?id=50772169\">34 minutes ago</a></span> <span id=\"unv_50772169\"></span> | <a href=\"item?id=50772169\">2&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50768834\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">3.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50768834' href='vote?id=50768834&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://echo.ls/dots-cwc/\">My OpenAI Dot made a discovery without me asking</a><span class=\"sitebit comhead\"> (<a href=\"from?site=echo.ls\"><span class=\"sitestr\">echo.ls</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50768834\">628 points</span> by <a href=\"user?id=maplet\">maplet</a> <span class=\"age\" title=\"2026-12-05T00:32:42\"><a href=\"item?id=50768834\">10 hours ago</a></span> <span id=\"unv_50768834\"></span> | <a href=\"item?id=50768834\">301&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50771319\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">4.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50771319' href='vote?id=50771319&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://calmatters.digitaldemocracy.org/bills/b-29278\">California to require businesses to provide customers with human support</a><span class=\"sitebit comhead\"> (<a href=\"from?site=digitaldemocracy.org\"><span class=\"sitestr\">digitaldemocracy.org</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50771319\">56 points</span> by <a href=\"user?id=DeepLogin\">DeepLogin</a> <span class=\"age\" title=\"2026-12-05T08:00:58\"><a href=\"item?id=50771319\">3 hours ago</a></span> <span id=\"unv_50771319\"></span> | <a href=\"item?id=50771319\">14&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50770393\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">5.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50770393' href='vote?id=50770393&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://bspicesim.com/\">BetterSPICE is a free, open-source SPICE circuit simulator</a><span class=\"sitebit comhead\"> (<a href=\"from?site=bspicesim.com\"><span class=\"sitestr\">bspicesim.com</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"scor",
+  "validation_failures": [],
+  "timestamp": "2026-12-05T11:17:02.278910+00:00",
+  "per_field_hashes": {
+    "title": {
+      "old": "783f44d86df5581604efd077eee16a810cfcde1bb078b7b02c6aae77252bba15",
+      "new": "593d3d9fe41fafa2b9fbe49536582ec03543d4b1d823716dcdb436f7e9edb109",
+      "changed": true
+    },
+    "comments_count": {
+      "old": "b89f9081b589974d3e9e1ae447723fbac000b074ad8bf18420ea1368bc62d301",
+      "new": "b89f9081b589974d3e9e1ae447723fbac000b074ad8bf18420ea1368bc62d301",
+      "changed": false
+    },
+    "author": {
+      "old": "8947868c47f530e407cf421ef457c275d889450b6fe79602c2d4efae0e5a8378",
+      "new": "c7cdf8e4498773079f79c5cf188a387d7412d4866696157bc5d85757698d4973",
+      "changed": true
+    },
+    "url": {
+      "old": "783f44d86df5581604efd077eee16a810cfcde1bb078b7b02c6aae77252bba15",
+      "new": "593d3d9fe41fafa2b9fbe49536582ec03543d4b1d823716dcdb436f7e9edb109",
+      "changed": true
+    },
+    "rank": {
+      "old": "da1f1cc731e928b2d1a96d11edee8d11e2b45867beae4ccd6c8086061caa24e0",
+      "new": "da1f1cc731e928b2d1a96d11edee8d11e2b45867beae4ccd6c8086061caa24e0",
+      "changed": false
+    },
+    "score": {
+      "old": "4113f50884ac8704dd1a79969c9ca105f7f9a088ca80a468fe772b5dc050f0a1",
+      "new": "023700d3482a3fd876932e4da26178e1fd4a40ca4a90673cb5f07e913f616a54",
+      "changed": true
+    }
+  }
+}
