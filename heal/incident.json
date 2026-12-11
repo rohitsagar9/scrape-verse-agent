@@ -1,0 +1,48 @@
+{
+  "collector_id": "c_mt5eqqbi2j9n8wv66n",
+  "url": "https://www.wemakedevs.org/hackathons",
+  "triggered_by": "hash_mismatch",
+  "old_hash": "f5dd0fa5e5b56506e66e42cc4a4cffde8b912bcf06fc1830b808ef96983f8784",
+  "new_hash": "0e3e34525f53a5098466859692acfa017c09bb4a4f5be183c9a7118171c1e603",
+  "changed_fields": [
+    "title",
+    "url",
+    "author",
+    "score"
+  ],
+  "new_block_html": "<html lang=\"en\" op=\"news\"><head><meta name=\"referrer\" content=\"origin\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><link rel=\"icon\" href=\"y18.svg\"><link rel=\"stylesheet\" type=\"text/css\" href=\"news.css?nWNYcQ7X3845HJabfmRR\"><link rel=\"alternate\" type=\"application/rss+xml\" title=\"RSS\" href=\"rss\"><title>Hacker News</title></head><body><center><table id=\"hnmain\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"85%\" bgcolor=\"#f6f6ef\"><tr><td bgcolor=\"#ff6600\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"padding:2px\"><tr><td style=\"width:18px;padding-right:4px\"><a href=\"https://news.ycombinator.com\"><img src=\"y18.svg\" width=\"18\" height=\"18\" style=\"border:1px white solid; display:block\"></a></td><td style=\"line-height:12pt; height:10px;\"><span class=\"pagetop\"><b class=\"hnname\"><a href=\"news\">Hacker News</a></b><a href=\"newest\">new</a> | <a href=\"front\">past</a> | <a href=\"newcomments\">comments</a> | <a href=\"ask\">ask</a> | <a href=\"show\">show</a> | <a href=\"jobs\">jobs</a> | <a href=\"submit\" rel=\"nofollow\">submit</a></span></td><td style=\"text-align:right;padding-right:4px;\"><span class=\"pagetop\"><a href=\"login?goto=news\">login</a></span></td></tr></table></td></tr><tr style='height:10px'/><tr id=\"bigbox\"><td><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr class=\"athing submission\" id=\"50856029\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">1.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50856029' href='vote?id=50856029&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://zeteo.uk/p/revealed-how-uk-police-use-phone\">Revealed: UK Police Are Using Phone-Extraction Technology Against Activists</a><span class=\"sitebit comhead\"> (<a href=\"from?site=zeteo.uk\"><span class=\"sitestr\">zeteo.uk</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50856029\">139 points</span> by <a href=\"user?id=latein\">latein</a> <span class=\"age\" title=\"2026-12-11T17:16:55\"><a href=\"item?id=50856029\">1 hour ago</a></span> <span id=\"unv_50856029\"></span> | <a href=\"item?id=50856029\">68&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50850418\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">2.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50850418' href='vote?id=50850418&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://openface.co/\">OpenFace – A permanent archive for open-source AI models</a><span class=\"sitebit comhead\"> (<a href=\"from?site=openface.co\"><span class=\"sitestr\">openface.co</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50850418\">629 points</span> by <a href=\"user?id=RachelF\">RachelF</a> <span class=\"age\" title=\"2026-12-11T08:57:01\"><a href=\"item?id=50850418\">9 hours ago</a></span> <span id=\"unv_50850418\"></span> | <a href=\"item?id=50850418\">131&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50856305\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">3.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50856305' href='vote?id=50856305&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://galileo-unbound.blog/2026/12/02/secret-squares-why-do-quadratic-forms-rule-physics/\">Secret Squares: Why Do Quadratic Forms Rule Physics?</a><span class=\"sitebit comhead\"> (<a href=\"from?site=galileo-unbound.blog\"><span class=\"sitestr\">galileo-unbound.blog</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50856305\">22 points</span> by <a href=\"user?id=ibobev\">ibobev</a> <span class=\"age\" title=\"2026-12-11T17:36:09\"><a href=\"item?id=50856305\">1 hour ago</a></span> <span id=\"unv_50856305\"></span> | <a href=\"item?id=50856305\">13&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50848787\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">4.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50848787' href='vote?id=50848787&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html\">Is your son an open source AI hacker?</a><span class=\"sitebit comhead\"> (<a href=\"from?site=trustmebrocertificateauthority.com\"><span class=\"sitestr\">trustmebrocertificateauthority.com</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50848787\">979 points</span> by <a href=\"user?id=lxe\">lxe</a> <span class=\"age\" title=\"2026-12-11T05:00:21\"><a href=\"item?id=50848787\">13 hours ago</a></span> <span id=\"unv_50848787\"></span> | <a href=\"item?id=50848787\">167&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50836838\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">5.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50836838' href='vote?id=50836838&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/\">DeepSeek weighs $250B IPO, filing by February</a><span class=\"sitebit comhead\"> (<a href=\"from?sit",
+  "validation_failures": [],
+  "timestamp": "2026-12-11T18:45:52.160202+00:00",
+  "per_field_hashes": {
+    "comments_count": {
+      "old": "b89f9081b589974d3e9e1ae447723fbac000b074ad8bf18420ea1368bc62d301",
+      "new": "b89f9081b589974d3e9e1ae447723fbac000b074ad8bf18420ea1368bc62d301",
+      "changed": false
+    },
+    "title": {
+      "old": "783f44d86df5581604efd077eee16a810cfcde1bb078b7b02c6aae77252bba15",
+      "new": "291f87da43b548849a16c3b344719db4c1a82d08340be540bcae908b1b89d427",
+      "changed": true
+    },
+    "url": {
+      "old": "783f44d86df5581604efd077eee16a810cfcde1bb078b7b02c6aae77252bba15",
+      "new": "291f87da43b548849a16c3b344719db4c1a82d08340be540bcae908b1b89d427",
+      "changed": true
+    },
+    "author": {
+      "old": "8947868c47f530e407cf421ef457c275d889450b6fe79602c2d4efae0e5a8378",
+      "new": "c7cdf8e4498773079f79c5cf188a387d7412d4866696157bc5d85757698d4973",
+      "changed": true
+    },
+    "rank": {
+      "old": "da1f1cc731e928b2d1a96d11edee8d11e2b45867beae4ccd6c8086061caa24e0",
+      "new": "da1f1cc731e928b2d1a96d11edee8d11e2b45867beae4ccd6c8086061caa24e0",
+      "changed": false
+    },
+    "score": {
+      "old": "4113f50884ac8704dd1a79969c9ca105f7f9a088ca80a468fe772b5dc050f0a1",
+      "new": "49a66e3b3a28fb4bb8e9ef31a5da1baf954af8340f7d5ce98467dc5a9717a42b",
+      "changed": true
+    }
+  }
+}
