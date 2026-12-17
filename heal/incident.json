@@ -1,0 +1,48 @@
+{
+  "collector_id": "c_mt5eqqbi2j9n8wv66n",
+  "url": "https://www.wemakedevs.org/hackathons",
+  "triggered_by": "hash_mismatch",
+  "old_hash": "f5dd0fa5e5b56506e66e42cc4a4cffde8b912bcf06fc1830b808ef96983f8784",
+  "new_hash": "817030a1e8e0087fcc7843d5eb9d6fef7d189e525d8de4634b174b64f45ba16d",
+  "changed_fields": [
+    "author",
+    "title",
+    "score",
+    "url"
+  ],
+  "new_block_html": "<html lang=\"en\" op=\"news\"><head><meta name=\"referrer\" content=\"origin\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><link rel=\"icon\" href=\"y18.svg\"><link rel=\"stylesheet\" type=\"text/css\" href=\"news.css?gIQcgxl1am1aQDqTYTxK\"><link rel=\"alternate\" type=\"application/rss+xml\" title=\"RSS\" href=\"rss\"><title>Hacker News</title></head><body><center><table id=\"hnmain\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"85%\" bgcolor=\"#f6f6ef\"><tr><td bgcolor=\"#ff6600\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"padding:2px\"><tr><td style=\"width:18px;padding-right:4px\"><a href=\"https://news.ycombinator.com\"><img src=\"y18.svg\" width=\"18\" height=\"18\" style=\"border:1px white solid; display:block\"></a></td><td style=\"line-height:12pt; height:10px;\"><span class=\"pagetop\"><b class=\"hnname\"><a href=\"news\">Hacker News</a></b><a href=\"newest\">new</a> | <a href=\"front\">past</a> | <a href=\"newcomments\">comments</a> | <a href=\"ask\">ask</a> | <a href=\"show\">show</a> | <a href=\"jobs\">jobs</a> | <a href=\"submit\" rel=\"nofollow\">submit</a></span></td><td style=\"text-align:right;padding-right:4px;\"><span class=\"pagetop\"><a href=\"login?goto=news\">login</a></span></td></tr></table></td></tr><tr style='height:10px'/><tr id=\"bigbox\"><td><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr class=\"athing submission\" id=\"50927980\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">1.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50927980' href='vote?id=50927980&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"item?id=50927980\">Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving</a></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50927980\">1439 points</span> by <a href=\"user?id=slopinthebag\">slopinthebag</a> <span class=\"age\" title=\"2026-12-16T23:44:46\"><a href=\"item?id=50927980\">9 hours ago</a></span> <span id=\"unv_50927980\"></span> | <a href=\"item?id=50927980\">566&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50924202\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">2.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50924202' href='vote?id=50924202&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://annas-archive.gl/\">The end of Anna&#x27;s Archive</a><span class=\"sitebit comhead\"> (<a href=\"from?site=annas-archive.gl\"><span class=\"sitestr\">annas-archive.gl</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50924202\">3082 points</span> by <a href=\"user?id=jarboot\">jarboot</a> <span class=\"age\" title=\"2026-12-16T18:58:40\"><a href=\"item?id=50924202\">14 hours ago</a></span> <span id=\"unv_50924202\"></span> | <a href=\"item?id=50924202\">745&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50932572\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">3.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50932572' href='vote?id=50932572&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture\">Our buildings have grown uglier</a><span class=\"sitebit comhead\"> (<a href=\"from?site=worksinprogress.news\"><span class=\"sitestr\">worksinprogress.news</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50932572\">17 points</span> by <a href=\"user?id=ersinesen\">ersinesen</a> <span class=\"age\" title=\"2026-12-17T08:09:41\"><a href=\"item?id=50932572\">49 minutes ago</a></span> <span id=\"unv_50932572\"></span> | <a href=\"item?id=50932572\">2&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50925154\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">4.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50925154' href='vote?id=50925154&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://www.ownyourphone.org/\">Own Your Phone</a><span class=\"sitebit comhead\"> (<a href=\"from?site=ownyourphone.org\"><span class=\"sitestr\">ownyourphone.org</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50925154\">1167 points</span> by <a href=\"user?id=todsacerdoti\">todsacerdoti</a> <span class=\"age\" title=\"2026-12-16T19:58:25\"><a href=\"item?id=50925154\">13 hours ago</a></span> <span id=\"unv_50925154\"></span> | <a href=\"item?id=50925154\">308&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50877720\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">5.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50877720' href='vote?id=50877720&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://community.wolfram.com/t/2027-is-prime-year/28811\">2027 is prime year</a><span class=\"sitebit comhead\"> (<a href=\"from?site=wolfram.com\"><span class=\"sitestr\">wolfram.com</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50877720\">52 points</span> by <a href=\"user?id=antononcube\">antononcube</a> <span class=\"age\" title=\"2026-12-13T15:43:51\"><a href=\"item?id=50877720\">2 hours ago</a></span> <span id=\"unv_50877720\"></span> | <a href",
+  "validation_failures": [],
+  "timestamp": "2026-12-17T09:00:01.093783+00:00",
+  "per_field_hashes": {
+    "author": {
+      "old": "8947868c47f530e407cf421ef457c275d889450b6fe79602c2d4efae0e5a8378",
+      "new": "c7cdf8e4498773079f79c5cf188a387d7412d4866696157bc5d85757698d4973",
+      "changed": true
+    },
+    "rank": {
+      "old": "da1f1cc731e928b2d1a96d11edee8d11e2b45867beae4ccd6c8086061caa24e0",
+      "new": "da1f1cc731e928b2d1a96d11edee8d11e2b45867beae4ccd6c8086061caa24e0",
+      "changed": false
+    },
+    "title": {
+      "old": "783f44d86df5581604efd077eee16a810cfcde1bb078b7b02c6aae77252bba15",
+      "new": "371b271686eac641be5f68fdeb8296898a17e9968b31956697b940878ae15792",
+      "changed": true
+    },
+    "comments_count": {
+      "old": "b89f9081b589974d3e9e1ae447723fbac000b074ad8bf18420ea1368bc62d301",
+      "new": "b89f9081b589974d3e9e1ae447723fbac000b074ad8bf18420ea1368bc62d301",
+      "changed": false
+    },
+    "score": {
+      "old": "4113f50884ac8704dd1a79969c9ca105f7f9a088ca80a468fe772b5dc050f0a1",
+      "new": "8f31cf10004c2b967e74ea94d15bfb9f3f578f713cb3dbfc89e14287044faa05",
+      "changed": true
+    },
+    "url": {
+      "old": "783f44d86df5581604efd077eee16a810cfcde1bb078b7b02c6aae77252bba15",
+      "new": "371b271686eac641be5f68fdeb8296898a17e9968b31956697b940878ae15792",
+      "changed": true
+    }
+  }
+}
