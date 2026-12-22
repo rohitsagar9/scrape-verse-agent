@@ -1,0 +1,48 @@
+{
+  "collector_id": "c_mt5eqqbi2j9n8wv66n",
+  "url": "https://www.wemakedevs.org/hackathons",
+  "triggered_by": "hash_mismatch",
+  "old_hash": "f5dd0fa5e5b56506e66e42cc4a4cffde8b912bcf06fc1830b808ef96983f8784",
+  "new_hash": "afc1f762d32551825fddc3c5a6e7d1d3f5982fc0c2fad2ca23f9d12680d031af",
+  "changed_fields": [
+    "author",
+    "score",
+    "url",
+    "title"
+  ],
+  "new_block_html": "<html lang=\"en\" op=\"news\"><head><meta name=\"referrer\" content=\"origin\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><link rel=\"icon\" href=\"y18.svg\"><link rel=\"stylesheet\" type=\"text/css\" href=\"news.css?eFphmeHw6h9vIwoMgVwP\"><link rel=\"alternate\" type=\"application/rss+xml\" title=\"RSS\" href=\"rss\"><title>Hacker News</title></head><body><center><table id=\"hnmain\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"85%\" bgcolor=\"#f6f6ef\"><tr><td bgcolor=\"#ff6600\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"padding:2px\"><tr><td style=\"width:18px;padding-right:4px\"><a href=\"https://news.ycombinator.com\"><img src=\"y18.svg\" width=\"18\" height=\"18\" style=\"border:1px white solid; display:block\"></a></td><td style=\"line-height:12pt; height:10px;\"><span class=\"pagetop\"><b class=\"hnname\"><a href=\"news\">Hacker News</a></b><a href=\"newest\">new</a> | <a href=\"front\">past</a> | <a href=\"newcomments\">comments</a> | <a href=\"ask\">ask</a> | <a href=\"show\">show</a> | <a href=\"jobs\">jobs</a> | <a href=\"submit\" rel=\"nofollow\">submit</a></span></td><td style=\"text-align:right;padding-right:4px;\"><span class=\"pagetop\"><a href=\"login?goto=news\">login</a></span></td></tr></table></td></tr><tr style='height:10px'/><tr id=\"bigbox\"><td><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr class=\"athing submission\" id=\"51002442\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">1.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_51002442' href='vote?id=51002442&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27\">Claude won&#x27;t finish an XSS audit on my own website without “Defense Access”</a><span class=\"sitebit comhead\"> (<a href=\"from?site=comentr.com\"><span class=\"sitestr\">comentr.com</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_51002442\">520 points</span> by <a href=\"user?id=hoodied\">hoodied</a> <span class=\"age\" title=\"2026-12-22T06:05:14\"><a href=\"item?id=51002442\">3 hours ago</a></span> <span id=\"unv_51002442\"></span> | <a href=\"item?id=51002442\">144&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"50999227\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">2.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_50999227' href='vote?id=50999227&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1\">&quot;I can&#x27;t give you that tokenizer&quot;</a><span class=\"sitebit comhead\"> (<a href=\"from?site=claude.ai\"><span class=\"sitestr\">claude.ai</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_50999227\">2008 points</span> by <a href=\"user?id=ubutler\">ubutler</a> <span class=\"age\" title=\"2026-12-21T23:34:20\"><a href=\"item?id=50999227\">10 hours ago</a></span> <span id=\"unv_50999227\"></span> | <a href=\"item?id=50999227\">576&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"51000839\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">3.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_51000839' href='vote?id=51000839&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://mutable.cc/blog/deepseek-is-crushing-anthropic/\">DeepSeek prices may be causing Anthropic to influence government regulations</a><span class=\"sitebit comhead\"> (<a href=\"from?site=mutable.cc\"><span class=\"sitestr\">mutable.cc</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_51000839\">640 points</span> by <a href=\"user?id=0xbadcafebee\">0xbadcafebee</a> <span class=\"age\" title=\"2026-12-22T02:18:16\"><a href=\"item?id=51000839\">7 hours ago</a></span> <span id=\"unv_51000839\"></span> | <a href=\"item?id=51000839\">266&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"51002896\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">4.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_51002896' href='vote?id=51002896&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"item?id=51002896\">Ask HN: Where did you move to from Claude Code</a></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_51002896\">254 points</span> by <a href=\"user?id=fnoef\">fnoef</a> <span class=\"age\" title=\"2026-12-22T07:21:28\"><a href=\"item?id=51002896\">2 hours ago</a></span> <span id=\"unv_51002896\"></span> | <a href=\"item?id=51002896\">134&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"51000756\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">5.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_51000756' href='vote?id=51000756&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://www.kimi.ai/blog/kimi-k3-2-flash\">Kimi K3.2 Flash</a><span class=\"sitebit comhead\"> (<a href=\"from?site=kimi.ai\"><span class=\"sitestr\">kimi.ai</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_51000756\">569 points</span> by <a href=\"user?id=tocariimaa\">tocariimaa</a> <span class=\"age\" title=\"2026-12-22T02:10:43\"><a href=\"item?id=51000756\">7 hours ago</a></",
+  "validation_failures": [],
+  "timestamp": "2026-12-22T09:40:00.303002+00:00",
+  "per_field_hashes": {
+    "rank": {
+      "old": "da1f1cc731e928b2d1a96d11edee8d11e2b45867beae4ccd6c8086061caa24e0",
+      "new": "da1f1cc731e928b2d1a96d11edee8d11e2b45867beae4ccd6c8086061caa24e0",
+      "changed": false
+    },
+    "author": {
+      "old": "8947868c47f530e407cf421ef457c275d889450b6fe79602c2d4efae0e5a8378",
+      "new": "c7cdf8e4498773079f79c5cf188a387d7412d4866696157bc5d85757698d4973",
+      "changed": true
+    },
+    "score": {
+      "old": "4113f50884ac8704dd1a79969c9ca105f7f9a088ca80a468fe772b5dc050f0a1",
+      "new": "fae3669fd63e31446c5d787c8f7e17014187815196f962cf88059cf664961e89",
+      "changed": true
+    },
+    "url": {
+      "old": "783f44d86df5581604efd077eee16a810cfcde1bb078b7b02c6aae77252bba15",
+      "new": "a00379bb069f3223525965b7dad4a3b1da40d3d96b5e8f6d84ccd7d51ab55146",
+      "changed": true
+    },
+    "title": {
+      "old": "783f44d86df5581604efd077eee16a810cfcde1bb078b7b02c6aae77252bba15",
+      "new": "a00379bb069f3223525965b7dad4a3b1da40d3d96b5e8f6d84ccd7d51ab55146",
+      "changed": true
+    },
+    "comments_count": {
+      "old": "b89f9081b589974d3e9e1ae447723fbac000b074ad8bf18420ea1368bc62d301",
+      "new": "b89f9081b589974d3e9e1ae447723fbac000b074ad8bf18420ea1368bc62d301",
+      "changed": false
+    }
+  }
+}
