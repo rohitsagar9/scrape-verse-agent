@@ -1,0 +1,48 @@
+{
+  "collector_id": "c_mt5eqqbi2j9n8wv66n",
+  "url": "https://www.wemakedevs.org/hackathons",
+  "triggered_by": "hash_mismatch",
+  "old_hash": "f5dd0fa5e5b56506e66e42cc4a4cffde8b912bcf06fc1830b808ef96983f8784",
+  "new_hash": "4325fc7f61a5ad2c8448a79aa47d58501fa3e718179e8e1fd1ebe2f80ec3a186",
+  "changed_fields": [
+    "url",
+    "author",
+    "title",
+    "score"
+  ],
+  "new_block_html": "<html lang=\"en\" op=\"news\"><head><meta name=\"referrer\" content=\"origin\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><link rel=\"icon\" href=\"y18.svg\"><link rel=\"stylesheet\" type=\"text/css\" href=\"news.css?VkUQE0XTkPoMv1wmNxaO\"><link rel=\"alternate\" type=\"application/rss+xml\" title=\"RSS\" href=\"rss\"><title>Hacker News</title></head><body><center><table id=\"hnmain\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"85%\" bgcolor=\"#f6f6ef\"><tr><td bgcolor=\"#ff6600\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"padding:2px\"><tr><td style=\"width:18px;padding-right:4px\"><a href=\"https://news.ycombinator.com\"><img src=\"y18.svg\" width=\"18\" height=\"18\" style=\"border:1px white solid; display:block\"></a></td><td style=\"line-height:12pt; height:10px;\"><span class=\"pagetop\"><b class=\"hnname\"><a href=\"news\">Hacker News</a></b><a href=\"newest\">new</a> | <a href=\"front\">past</a> | <a href=\"newcomments\">comments</a> | <a href=\"ask\">ask</a> | <a href=\"show\">show</a> | <a href=\"jobs\">jobs</a> | <a href=\"submit\" rel=\"nofollow\">submit</a></span></td><td style=\"text-align:right;padding-right:4px;\"><span class=\"pagetop\"><a href=\"login?goto=news\">login</a></span></td></tr></table></td></tr><tr style='height:10px'/><tr id=\"bigbox\"><td><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr class=\"athing submission\" id=\"51083345\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">1.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_51083345' href='vote?id=51083345&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"item?id=51083345\">I&#x27;m Exhausted</a></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_51083345\">456 points</span> by <a href=\"user?id=eayurt\">eayurt</a> <span class=\"age\" title=\"2026-12-28T07:38:47\"><a href=\"item?id=51083345\">2 hours ago</a></span> <span id=\"unv_51083345\"></span> | <a href=\"item?id=51083345\">197&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"51081074\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">2.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_51081074' href='vote?id=51081074&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/\">Writing Leads to Thinking</a><span class=\"sitebit comhead\"> (<a href=\"from?site=historians.org\"><span class=\"sitestr\">historians.org</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_51081074\">420 points</span> by <a href=\"user?id=pavel_lishin\">pavel_lishin</a> <span class=\"age\" title=\"2026-12-28T02:59:06\"><a href=\"item?id=51081074\">7 hours ago</a></span> <span id=\"unv_51081074\"></span> | <a href=\"item?id=51081074\">100&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"51080048\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">3.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_51080048' href='vote?id=51080048&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://axxzywastaken.github.io/aurora-feed/\">M4 Max on Linux: up to 2.8× the battery life</a><span class=\"sitebit comhead\"> (<a href=\"from?site=axxzywastaken.github.io\"><span class=\"sitestr\">axxzywastaken.github.io</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_51080048\">522 points</span> by <a href=\"user?id=cwaffles\">cwaffles</a> <span class=\"age\" title=\"2026-12-28T00:56:44\"><a href=\"item?id=51080048\">9 hours ago</a></span> <span id=\"unv_51080048\"></span> | <a href=\"item?id=51080048\">269&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"51084032\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">4.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_51084032' href='vote?id=51084032&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://www.andyrdt.com/posts/joining-thinking-machines\">Joining Thinking Machines</a><span class=\"sitebit comhead\"> (<a href=\"from?site=andyrdt.com\"><span class=\"sitestr\">andyrdt.com</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_51084032\">33 points</span> by <a href=\"user?id=gwgundersen\">gwgundersen</a> <span class=\"age\" title=\"2026-12-28T08:42:48\"><a href=\"item?id=51084032\">1 hour ago</a></span> <span id=\"unv_51084032\"></span> | <a href=\"item?id=51084032\">8&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"51074546\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">5.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_51074546' href='vote?id=51074546&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/\">Pulling up the ladder, locking down the future</a><span class=\"sitebit comhead\"> (<a href=\"from?site=joshstrange.com\"><span class=\"sitestr\">joshstrange.com</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_51074546\">1484 points</span> by <a href=\"user?id=joshstrange\">joshstrange</a> <span class=\"age\" title=\"2026-12-27T15:02:38\"><a href=\"item?id=51074546\">1",
+  "validation_failures": [],
+  "timestamp": "2026-12-28T10:30:56.870365+00:00",
+  "per_field_hashes": {
+    "url": {
+      "old": "783f44d86df5581604efd077eee16a810cfcde1bb078b7b02c6aae77252bba15",
+      "new": "bcfc646ad032e26f358bac87612f0476255529a1f3b8eee906126bf056ae2b17",
+      "changed": true
+    },
+    "rank": {
+      "old": "da1f1cc731e928b2d1a96d11edee8d11e2b45867beae4ccd6c8086061caa24e0",
+      "new": "da1f1cc731e928b2d1a96d11edee8d11e2b45867beae4ccd6c8086061caa24e0",
+      "changed": false
+    },
+    "comments_count": {
+      "old": "b89f9081b589974d3e9e1ae447723fbac000b074ad8bf18420ea1368bc62d301",
+      "new": "b89f9081b589974d3e9e1ae447723fbac000b074ad8bf18420ea1368bc62d301",
+      "changed": false
+    },
+    "author": {
+      "old": "8947868c47f530e407cf421ef457c275d889450b6fe79602c2d4efae0e5a8378",
+      "new": "c7cdf8e4498773079f79c5cf188a387d7412d4866696157bc5d85757698d4973",
+      "changed": true
+    },
+    "title": {
+      "old": "783f44d86df5581604efd077eee16a810cfcde1bb078b7b02c6aae77252bba15",
+      "new": "bcfc646ad032e26f358bac87612f0476255529a1f3b8eee906126bf056ae2b17",
+      "changed": true
+    },
+    "score": {
+      "old": "4113f50884ac8704dd1a79969c9ca105f7f9a088ca80a468fe772b5dc050f0a1",
+      "new": "dae1c30d1d2328001687ab78f45d3aea9f2454e6106fc5ece0d2f779f5246de6",
+      "changed": true
+    }
+  }
+}
