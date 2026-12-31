@@ -1,0 +1,48 @@
+{
+  "collector_id": "c_mt5eqqbi2j9n8wv66n",
+  "url": "https://www.wemakedevs.org/hackathons",
+  "triggered_by": "hash_mismatch",
+  "old_hash": "f5dd0fa5e5b56506e66e42cc4a4cffde8b912bcf06fc1830b808ef96983f8784",
+  "new_hash": "3534f26a18e5cb6c9a16da21217cd4d19744fd0b8eba3e4d4f08bfd8b8fe4e18",
+  "changed_fields": [
+    "author",
+    "title",
+    "url",
+    "score"
+  ],
+  "new_block_html": "<html lang=\"en\" op=\"news\"><head><meta name=\"referrer\" content=\"origin\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><link rel=\"icon\" href=\"y18.svg\"><link rel=\"stylesheet\" type=\"text/css\" href=\"news.css?G0haeoU9RvMZMwGkHVbk\"><link rel=\"alternate\" type=\"application/rss+xml\" title=\"RSS\" href=\"rss\"><title>Hacker News</title></head><body><center><table id=\"hnmain\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"85%\" bgcolor=\"#f6f6ef\"><tr><td bgcolor=\"#ff6600\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"padding:2px\"><tr><td style=\"width:18px;padding-right:4px\"><a href=\"https://news.ycombinator.com\"><img src=\"y18.svg\" width=\"18\" height=\"18\" style=\"border:1px white solid; display:block\"></a></td><td style=\"line-height:12pt; height:10px;\"><span class=\"pagetop\"><b class=\"hnname\"><a href=\"news\">Hacker News</a></b><a href=\"newest\">new</a> | <a href=\"front\">past</a> | <a href=\"newcomments\">comments</a> | <a href=\"ask\">ask</a> | <a href=\"show\">show</a> | <a href=\"jobs\">jobs</a> | <a href=\"submit\" rel=\"nofollow\">submit</a></span></td><td style=\"text-align:right;padding-right:4px;\"><span class=\"pagetop\"><a href=\"login?goto=news\">login</a></span></td></tr></table></td></tr><tr style='height:10px'/><tr id=\"bigbox\"><td><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr class=\"athing submission\" id=\"51130170\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">1.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_51130170' href='vote?id=51130170&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://github.com/DavidBellamy/claude-sift-beacon-evidence\">Claude Sift Beacon Evidence</a><span class=\"sitebit comhead\"> (<a href=\"from?site=github.com/davidbellamy\"><span class=\"sitestr\">github.com/davidbellamy</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_51130170\">74 points</span> by <a href=\"user?id=jacquesm\">jacquesm</a> <span class=\"age\" title=\"2026-12-31T08:50:46\"><a href=\"item?id=51130170\">1 hour ago</a></span> <span id=\"unv_51130170\"></span> | <a href=\"item?id=51130170\">16&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"51125724\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">2.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_51125724' href='vote?id=51125724&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://csrc.nist.gov/projects/crypto-transitions\">Cryptographic Algorithm Transitions</a><span class=\"sitebit comhead\"> (<a href=\"from?site=nist.gov\"><span class=\"sitestr\">nist.gov</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_51125724\">589 points</span> by <a href=\"user?id=jacobedawson\">jacobedawson</a> <span class=\"age\" title=\"2026-12-30T22:47:32\"><a href=\"item?id=51125724\">11 hours ago</a></span> <span id=\"unv_51125724\"></span> | <a href=\"item?id=51125724\">361&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"51120999\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">3.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_51120999' href='vote?id=51120999&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://ladybird.org/posts/windows-alpha/\">Ladybird is now available for Windows</a><span class=\"sitebit comhead\"> (<a href=\"from?site=ladybird.org\"><span class=\"sitestr\">ladybird.org</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_51120999\">1146 points</span> by <a href=\"user?id=frabjoused\">frabjoused</a> <span class=\"age\" title=\"2026-12-30T16:50:14\"><a href=\"item?id=51120999\">17 hours ago</a></span> <span id=\"unv_51120999\"></span> | <a href=\"item?id=51120999\">531&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"51129195\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">4.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_51129195' href='vote?id=51129195&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://symbolic.software/blog/2026-12-30-whatsapp/\">WhatsApp&#x27;s metadata collection undermines end-to-end encryption</a><span class=\"sitebit comhead\"> (<a href=\"from?site=symbolic.software\"><span class=\"sitestr\">symbolic.software</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_51129195\">194 points</span> by <a href=\"user?id=rzk\">rzk</a> <span class=\"age\" title=\"2026-12-31T06:05:35\"><a href=\"item?id=51129195\">2 hours ago</a></span> <span id=\"unv_51129195\"></span> | <a href=\"item?id=51129195\">59&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"51127216\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">5.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_51127216' href='vote?id=51127216&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://computerplease.dev/\">Computer, Please</a><span class=\"sitebit comhead\"> (<a href=\"from?site=computerplease.dev\"><span class=\"sitestr\">computerplease.dev</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_51127216\">208 points</span> by <a href=\"user?id=handfuloflight\">handf",
+  "validation_failures": [],
+  "timestamp": "2026-12-31T09:56:13.815296+00:00",
+  "per_field_hashes": {
+    "author": {
+      "old": "8947868c47f530e407cf421ef457c275d889450b6fe79602c2d4efae0e5a8378",
+      "new": "c7cdf8e4498773079f79c5cf188a387d7412d4866696157bc5d85757698d4973",
+      "changed": true
+    },
+    "title": {
+      "old": "783f44d86df5581604efd077eee16a810cfcde1bb078b7b02c6aae77252bba15",
+      "new": "33763a513f61fe58d3e69d6f718348633e9a3b8dd1dc8d6b6b9a3530292575f3",
+      "changed": true
+    },
+    "comments_count": {
+      "old": "b89f9081b589974d3e9e1ae447723fbac000b074ad8bf18420ea1368bc62d301",
+      "new": "b89f9081b589974d3e9e1ae447723fbac000b074ad8bf18420ea1368bc62d301",
+      "changed": false
+    },
+    "rank": {
+      "old": "da1f1cc731e928b2d1a96d11edee8d11e2b45867beae4ccd6c8086061caa24e0",
+      "new": "da1f1cc731e928b2d1a96d11edee8d11e2b45867beae4ccd6c8086061caa24e0",
+      "changed": false
+    },
+    "url": {
+      "old": "783f44d86df5581604efd077eee16a810cfcde1bb078b7b02c6aae77252bba15",
+      "new": "33763a513f61fe58d3e69d6f718348633e9a3b8dd1dc8d6b6b9a3530292575f3",
+      "changed": true
+    },
+    "score": {
+      "old": "4113f50884ac8704dd1a79969c9ca105f7f9a088ca80a468fe772b5dc050f0a1",
+      "new": "47f9bb971caab8465c8e17a243d2a73b913370684614a6332195fad7fe0c731c",
+      "changed": true
+    }
+  }
+}
