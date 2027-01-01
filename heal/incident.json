@@ -1,0 +1,48 @@
+{
+  "collector_id": "c_mt5eqqbi2j9n8wv66n",
+  "url": "https://www.wemakedevs.org/hackathons",
+  "triggered_by": "hash_mismatch",
+  "old_hash": "f5dd0fa5e5b56506e66e42cc4a4cffde8b912bcf06fc1830b808ef96983f8784",
+  "new_hash": "f9529644e413de2bc03e7cc2cfeeb45b3cb09bfb435611485bf2da56ebf41288",
+  "changed_fields": [
+    "author",
+    "title",
+    "url",
+    "score"
+  ],
+  "new_block_html": "<html lang=\"en\" op=\"news\"><head><meta name=\"referrer\" content=\"origin\"><meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"><link rel=\"icon\" href=\"y18.svg\"><link rel=\"stylesheet\" type=\"text/css\" href=\"news.css?G0haeoU9RvMZMwGkHVbk\"><link rel=\"alternate\" type=\"application/rss+xml\" title=\"RSS\" href=\"rss\"><title>Hacker News</title></head><body><center><table id=\"hnmain\" border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"85%\" bgcolor=\"#f6f6ef\"><tr><td bgcolor=\"#ff6600\"><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\" width=\"100%\" style=\"padding:2px\"><tr><td style=\"width:18px;padding-right:4px\"><a href=\"https://news.ycombinator.com\"><img src=\"y18.svg\" width=\"18\" height=\"18\" style=\"border:1px white solid; display:block\"></a></td><td style=\"line-height:12pt; height:10px;\"><span class=\"pagetop\"><b class=\"hnname\"><a href=\"news\">Hacker News</a></b><a href=\"newest\">new</a> | <a href=\"front\">past</a> | <a href=\"newcomments\">comments</a> | <a href=\"ask\">ask</a> | <a href=\"show\">show</a> | <a href=\"jobs\">jobs</a> | <a href=\"submit\" rel=\"nofollow\">submit</a></span></td><td style=\"text-align:right;padding-right:4px;\"><span class=\"pagetop\"><a href=\"login?goto=news\">login</a></span></td></tr></table></td></tr><tr style='height:10px'/><tr id=\"bigbox\"><td><table border=\"0\" cellpadding=\"0\" cellspacing=\"0\"><tr class=\"athing submission\" id=\"51143884\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">1.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_51143884' href='vote?id=51143884&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://github.com/openai/codex/issues/71902\">Codex Desktop sends raw Git diffs to analytics with analytics disabled</a><span class=\"sitebit comhead\"> (<a href=\"from?site=github.com/openai\"><span class=\"sitestr\">github.com/openai</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_51143884\">288 points</span> by <a href=\"user?id=aiunpacks\">aiunpacks</a> <span class=\"age\" title=\"2027-01-01T07:21:10\"><a href=\"item?id=51143884\">3 hours ago</a></span> <span id=\"unv_51143884\"></span> | <a href=\"item?id=51143884\">67&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"51137492\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">2.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_51137492' href='vote?id=51137492&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://thelastshelf.org/\">The Last Shelf – A Project to Decentralize Anna&#x27;s Archive</a><span class=\"sitebit comhead\"> (<a href=\"from?site=thelastshelf.org\"><span class=\"sitestr\">thelastshelf.org</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_51137492\">523 points</span> by <a href=\"user?id=rzk\">rzk</a> <span class=\"age\" title=\"2026-12-31T19:19:02\"><a href=\"item?id=51137492\">7 hours ago</a></span> <span id=\"unv_51137492\"></span> | <a href=\"item?id=51137492\">99&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"51143406\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">3.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_51143406' href='vote?id=51143406&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/\">Dow dumped record amount of likely cancer-causing toxin into Mississippi River</a><span class=\"sitebit comhead\"> (<a href=\"from?site=floodlightnews.org\"><span class=\"sitestr\">floodlightnews.org</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_51143406\">167 points</span> by <a href=\"user?id=Jimmc414\">Jimmc414</a> <span class=\"age\" title=\"2027-01-01T05:54:22\"><a href=\"item?id=51143406\">4 hours ago</a></span> <span id=\"unv_51143406\"></span> | <a href=\"item?id=51143406\">42&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"51136885\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">4.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_51136885' href='vote?id=51136885&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://river.ai/river-1-base\">River-1-Base: 2.66T-parameter open-weight model</a><span class=\"sitebit comhead\"> (<a href=\"from?site=river.ai\"><span class=\"sitestr\">river.ai</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><td class=\"subtext\"><span class=\"subline\"><span class=\"score\" id=\"score_51136885\">867 points</span> by <a href=\"user?id=jasondavies\">jasondavies</a> <span class=\"age\" title=\"2026-12-31T18:35:42\"><a href=\"item?id=51136885\">15 hours ago</a></span> <span id=\"unv_51136885\"></span> | <a href=\"item?id=51136885\">218&nbsp;comments</a></span></td></tr><tr class=\"spacer\" style=\"height:5px\"></tr><tr class=\"athing submission\" id=\"51144190\"><td align=\"right\" valign=\"top\" class=\"title\"><span class=\"rank\">5.</span></td><td valign=\"top\" class=\"votelinks\"><center><a id='up_51144190' href='vote?id=51144190&amp;how=up&amp;goto=news'><div class='votearrow' title='upvote'></div></a></center></td><td class=\"title\"><span class=\"titleline\"><a href=\"https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home\">A toy phone sold on Amazon had a hidden program in it to check in and send texts</a><span class=\"sitebit comhead\"> (<a href=\"from?site=aaddrick.com\"><span class=\"sitestr\">aaddrick.com</span></a>)</span></span></td></tr><tr><td colspan=\"2\"></td><t",
+  "validation_failures": [],
+  "timestamp": "2027-01-01T10:22:39.337566+00:00",
+  "per_field_hashes": {
+    "rank": {
+      "old": "da1f1cc731e928b2d1a96d11edee8d11e2b45867beae4ccd6c8086061caa24e0",
+      "new": "da1f1cc731e928b2d1a96d11edee8d11e2b45867beae4ccd6c8086061caa24e0",
+      "changed": false
+    },
+    "comments_count": {
+      "old": "b89f9081b589974d3e9e1ae447723fbac000b074ad8bf18420ea1368bc62d301",
+      "new": "b89f9081b589974d3e9e1ae447723fbac000b074ad8bf18420ea1368bc62d301",
+      "changed": false
+    },
+    "author": {
+      "old": "8947868c47f530e407cf421ef457c275d889450b6fe79602c2d4efae0e5a8378",
+      "new": "c7cdf8e4498773079f79c5cf188a387d7412d4866696157bc5d85757698d4973",
+      "changed": true
+    },
+    "title": {
+      "old": "783f44d86df5581604efd077eee16a810cfcde1bb078b7b02c6aae77252bba15",
+      "new": "d1a4ffaaebc01c62877b1ef6a71b0dbb4b7c0faa02f9e658b3759e567eb6331f",
+      "changed": true
+    },
+    "url": {
+      "old": "783f44d86df5581604efd077eee16a810cfcde1bb078b7b02c6aae77252bba15",
+      "new": "d1a4ffaaebc01c62877b1ef6a71b0dbb4b7c0faa02f9e658b3759e567eb6331f",
+      "changed": true
+    },
+    "score": {
+      "old": "4113f50884ac8704dd1a79969c9ca105f7f9a088ca80a468fe772b5dc050f0a1",
+      "new": "46717acc22e497c86d1c1bc04e5abf20f224d03f9c40022ed2634c3a1f9b49d7",
+      "changed": true
+    }
+  }
+}
